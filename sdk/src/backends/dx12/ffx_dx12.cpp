@@ -1683,7 +1683,7 @@ FfxErrorCode DestroyResourceDX12(
 	return FFX_ERROR_OUT_OF_RANGE;
 }
 
-DXGI_FORMAT patchDxgiFormatWithFfxUsage(DXGI_FORMAT dxResFmt, FfxSurfaceFormat ffxFmt)
+static DXGI_FORMAT patchDxgiFormatWithFfxUsage(DXGI_FORMAT dxResFmt, FfxSurfaceFormat ffxFmt)
 {
     DXGI_FORMAT fromFfx = ffxGetDX12FormatFromSurfaceFormat(ffxFmt);
     DXGI_FORMAT fmt = dxResFmt;
