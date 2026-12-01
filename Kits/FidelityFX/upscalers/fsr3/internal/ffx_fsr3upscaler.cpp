@@ -26,7 +26,11 @@
 #include <cfloat>       // for FLT_EPSILON
 #include "../include/ffx_fsr3upscaler.h"
 
+#if defined(FFX_BACKEND_DX11)
+#include "../../../backend/dx11/ffx_backends_dx11.h"
+#else
 #include "../../../api/internal/ffx_backends.h"
+#endif
 
 #define FFX_CPU
 
